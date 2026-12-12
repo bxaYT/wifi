@@ -6,7 +6,7 @@ Application graphique Python (`tkinter`) conçue pour Windows afin d'auditer les
 
 ## Fonctionnalités de l'application
 
-* **Nom de l'appareil dans l'en-tête :** récupère automatiquement le nom de la machine (`platform.node()`) pour l'afficher dans la barre supérieure et la barre d'état.
+* **Nom de l'appareil dans l'en-tête :** récupère automatiquement le nom de la machine (`platform.node()`) pour l'afficher dans la fenêtre et la barre d'état.
 * **Interface sombre lisible :** design `tkinter` / `ttk` sombre avec des couleurs simples et contrastées.
 * **Radar & onde en direct (`Canvas`) :** animation continue du radar et de l'onde de signal sans bloquer l'interface.
 * **Apparition animée des résultats :** affichage progressif des réseaux détectés à chaque balayage.
@@ -17,8 +17,13 @@ Application graphique Python (`tkinter`) conçue pour Windows afin d'auditer les
 
 ---
 
-## Prérequis & Démarrage
+## Versions & Prérequis (`Python` et `pip`)
 
-1. Vérifier que **Python 3** est installé sur Windows :
-   ```cmd
-   python --version
+* **Python :** version **3.10 ou supérieure** recommandée (les versions récentes incluent `3.14.11` et `3.15.3`). `tkinter` et `ctypes` sont inclus dans la bibliothèque standard de Python sur Windows.
+* **pip :** gestionnaire de paquets Python (version récente **26.3.1**, requérant Python 3.10+).
+
+### 1. Vérifier les versions installées dans CMD
+
+```cmd
+python --version
+python -m pip --version
